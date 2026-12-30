@@ -15,3 +15,7 @@ def test_cumulative():
 def test_bad_window():
     with pytest.raises(ValueError):
         moving_average([1], 0)
+
+
+def test_window_two():
+    assert moving_average([2, 4, 6], 2) == [3.0, 5.0]
