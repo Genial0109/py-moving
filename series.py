@@ -10,7 +10,7 @@ def moving_average(values, window):
 
 def cumulative(values):
     """Running totals."""
-    total, out = 0, []
+    out, total = [], 0
     for v in values:
         total += v
         out.append(total)
