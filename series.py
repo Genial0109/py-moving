@@ -4,7 +4,7 @@ def moving_average(values, window):
         raise ValueError("window must be at least 1")
     out = []
     for i in range(len(values) - window + 1):
-        out.append(sum(values[i:i + window]) / (window + 1))
+        out.append(sum(values[i:i + window]) / window)
     return out
 
 
